@@ -1,0 +1,24 @@
+POST localhost:8080/graphql
+Content-Type: application/json
+
+{
+  "query": "{ allBooks { id title author } }"
+}
+
+###
+
+POST localhost:8080/graphql
+Content-Type: application/json
+
+{
+"query": "mutation { addBook(title: \"Hello\", author: \"Me\") { id title author } }"
+}
+
+###
+
+POST localhost:8080/graphql
+Content-Type: application/json
+
+{
+  "query": "{ bookById(id: 1) { id title author } }"
+}
